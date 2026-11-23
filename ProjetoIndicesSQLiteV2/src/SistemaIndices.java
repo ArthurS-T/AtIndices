@@ -4,7 +4,7 @@ import java.util.Optional;
 import java.util.Scanner;
 
 /**
- * Sistema Índices 2.0
+ * Sistema Índices 2.1
  *
  * Recebe resultados já calculados, apresenta uma conclusão e preserva cada
  * análise em um banco SQLite. Não há cálculo de índices neste programa.
