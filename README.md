@@ -1,6 +1,6 @@
 # Projeto Índices 2.1 — Java + SQLite
 
-Atualização didática do sistema da atividade **República dos Dados**. O aluno
+Atualização didática do sistema da atividade **República dos Gagos**. O aluno
 continua digitando resultados já calculados; o Java não faz percentuais nem
 médias. A versão 2.1 preserva cada análise em um arquivo SQLite e permite
 consultar o histórico depois de fechar e abrir o programa.
